@@ -1,0 +1,5 @@
+shared/atlas.json
+public/atlas/
+dist/
+release/
+.tmp/
